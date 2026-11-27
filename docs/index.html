@@ -44,24 +44,35 @@
       </div>
     </section>
     <section id="story" class="section split story">
-      <img class="arch" src="assets/farm.jpg" alt="Illustrative photograph of goats near a wooden pasture fence" loading="lazy">
+      <figure class="story-plate">
+        <div class="plate-frame">
+          <p class="eyebrow">Creamery • Pasture</p>
+          <img src="assets/farm.jpg" alt="Illustrative photograph of goats near a wooden pasture fence" loading="lazy">
+        </div>
+        <figcaption>Carolina farmstead</figcaption>
+      </figure>
       <div>
         <p class="eyebrow">Our Story</p>
         <h2>Rooted in Tradition,<br><em>Raised in Carolina.</em></h2>
+        <p class="story-quote">Old World Craft. Carolina Charm.</p>
         <p class="intro">CREM-A-REE brings old-world goat dairy traditions together with the character of the Carolinas.</p>
+        <p class="intro">The dairy collection takes its cues from traditional goat cheeses, from soft, fresh chèvre to firm, aged tomme. Whole goat milk rounds out the collection.</p>
       </div>
     </section>
     <section id="where-to-buy" class="section">
-      <div class="section-heading"><h2>Where to Buy</h2><p>Preview locations from the wireframe. Retail availability is pending confirmation.</p></div>
-      <div class="locator">
-        <label for="store-search">Filter example locations by city or ZIP code</label>
-        <div class="search"><input id="store-search" type="search" placeholder="City or ZIP code"><button class="button small" id="clear-search" type="button">Clear</button></div>
-        <p id="store-status" role="status"></p>
-      </div>
+      <div class="section-heading"><p class="eyebrow ruled">Purveyor Locator</p><h2>Where to Buy</h2><p>Explore example listings for farmers markets, independent grocers, and specialty shops. Retail availability is pending confirmation.</p></div>
+      <form class="locator" id="store-locator" role="search" aria-label="Retailer locator">
+        <div class="search">
+          <input id="store-search" type="search" aria-label="City, state, or ZIP code" placeholder="Enter city, state, or ZIP code">
+          <button class="button small" type="submit">Locate Provisions</button>
+          <button class="button small clear" id="clear-search" type="button">Clear</button>
+        </div>
+        <div class="locator-meta"><span>Example regions • NC, SC, GA</span><span id="store-status" role="status">Showing 3 example locations</span></div>
+      </form>
       <div class="cards" id="stores">
-        <article class="store"><h3>Carolina Heritage Provisions</h3><p>Charleston, SC 29401</p></article>
-        <article class="store"><h3>Piedmont Farmers Market</h3><p>Raleigh, NC 27603</p></article>
-        <article class="store"><h3>The Lowcountry Larder</h3><p>Savannah, GA 31401</p></article>
+        <article class="store"><div class="store-meta"><span>Specialty grocer</span><span>SC-01</span></div><h3>Carolina Heritage Provisions &amp; Cheese</h3><dl><dt>Location</dt><dd>Charleston, SC 29401</dd></dl></article>
+        <article class="store"><div class="store-meta"><span>Direct farm stand</span><span>NC-04</span></div><h3>Piedmont Farmers Market (Dairy Pavilion)</h3><dl><dt>Location</dt><dd>Raleigh, NC 27603</dd></dl></article>
+        <article class="store"><div class="store-meta"><span>Artisan pantry</span><span>GA-02</span></div><h3>The Lowcountry Larder &amp; Grocer</h3><dl><dt>Location</dt><dd>Savannah, GA 31401</dd></dl></article>
       </div>
     </section>
   </main>
