@@ -4,6 +4,9 @@ Read `WEBSITE_EVALUATION.md` before working on these websites. It records the pr
 
 ## Required completion workflow
 
+- Keep the Google Stitch API key local to this Windows user. This rule applies to every repository in this workspace, including explicit requests to push, open pull requests, or deploy. Never put the key or its encrypted copy in Git, GitHub, browser code, build artifacts, logs, or documentation.
+- Local tools that need Stitch can read the Windows user-encrypted file at `%LOCALAPPDATA%\Hawker\website-dev\stitch.dpapi` with PowerShell's `ConvertTo-SecureString`. Pass the recovered value only to the process using Stitch. Before a push, review the staged files and outgoing commits for credentials without printing secret values.
+
 - Identify the owning repository, branch, remote, and existing user changes before editing. This workspace contains separate repositories. Do not mix their files, histories, or publishing destinations.
 - Fetch the intended remote and check for incoming changes. Preserve unrelated local work. Reconcile relevant incoming changes without overwriting either side; never force-push or reset user work.
 - Review the result against the user's request and the website guide. Fix issues introduced by the change and check whether any necessary corrections remain before finishing.
