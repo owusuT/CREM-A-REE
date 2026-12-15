@@ -81,3 +81,9 @@ The collection demonstrates a useful preference for lightweight sites with stron
 The main organisational issue is the outer CREM-A-REE repository containing unrelated local and nested projects. The planned workspace rename and this inventory clarify that boundary, but moving repositories or changing their publishing setup is a separate task. Do not reorganise history as part of an ordinary design edit. Windows denied the attempted folder rename during this task; until the move is confirmed, the existing path remains `Beat_website`.
 
 Future priorities are business-approved content for incomplete examples, readable secondary typography, confirmation of each project's actual deployment destination, and a fuller HVAC README plus review of its navigation targets and production enquiry connection. These are recorded considerations, not a claim that every site has passed a fresh full production audit today.
+
+### GitHub verification during this review
+
+The root, Hawker, Su, and HVAC documentation commits were pushed and their local commits were compared with the actual remote `main` refs. All four matched. Existing unrelated files and deletions were preserved. GitHub CLI was switched to the saved `owusuT` account at the user's request.
+
+The Su fork's Pages run for commit `b520d8e` failed at deployment because no artifact named `github-pages` was found. That is a deployment blocker, not a failed source push. CREM-A-REE and HVAC workflow runs were still in progress at the last check. No Actions runs were returned for Hawker. Do not describe these observations as confirmation that all sites are deployed; check current runs again when publishing is the task.
