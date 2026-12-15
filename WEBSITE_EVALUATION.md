@@ -1,4 +1,4 @@
-# websites-dev: website evaluation and working guide
+# website-dev: website evaluation and working guide
 
 Last reviewed: December 15, 2026.
 
@@ -6,7 +6,7 @@ Last reviewed: December 15, 2026.
 
 This workspace brings together our website experiments and independent website projects. Our aim is to give each business or artist a clear, distinctive online presence that shows the care behind their work. Keep this document current when a project, preference, repository, or publishing workflow changes.
 
-The intended workspace folder name is `websites-dev`, previously `Beat_website`. A folder rename does not rename GitHub repositories or publish a website.
+The workspace folder is `C:\Users\Admin\Documents\ChatGPT\website-dev`, previously `Beat_website`. The user completed the rename on December 15, 2026; the actual name is `website-dev` (singular). A folder rename does not rename GitHub repositories or publish a website.
 
 ## What we have built
 
@@ -78,7 +78,7 @@ This workflow applies whenever work is performed. It does not create an unattend
 
 The collection demonstrates a useful preference for lightweight sites with strong brand presentation and direct interactions. Hawker adds a consistent multi-page structure, an explicit mission, concept disclosures, and a practical enquiry flow. Its previous browser checks covered desktop, 390px, and 320px layouts, navigation, FAQ controls, concept dialogs, and enquiry draft persistence.
 
-The main organisational issue is the outer CREM-A-REE repository containing unrelated local and nested projects. The planned workspace rename and this inventory clarify that boundary, but moving repositories or changing their publishing setup is a separate task. Do not reorganise history as part of an ordinary design edit. Windows denied the attempted folder rename during this task; until the move is confirmed, the existing path remains `Beat_website`.
+The main organisational issue is the outer CREM-A-REE repository containing unrelated local and nested projects. The completed workspace rename and this inventory clarify that boundary, but moving repositories or changing their publishing setup is a separate task. Do not reorganise history as part of an ordinary design edit. The user completed the folder rename after Windows denied the initial attempt. The old `Beat_website` path no longer exists; use `website-dev` for future commands and open this folder in Codex.
 
 Future priorities are business-approved content for incomplete examples, readable secondary typography, confirmation of each project's actual deployment destination, and a fuller HVAC README plus review of its navigation targets and production enquiry connection. These are recorded considerations, not a claim that every site has passed a fresh full production audit today.
 
