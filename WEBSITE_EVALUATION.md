@@ -1,6 +1,6 @@
 # website-dev: website evaluation and working guide
 
-Last reviewed: December 15, 2026.
+Last reviewed: December 17, 2026 (Hawker production and enquiries).
 
 ## Purpose
 
@@ -53,7 +53,7 @@ Start with plain HTML, CSS, and JavaScript when they meet the brief. Introduce a
 
 Keep independently published sites in their own folder and repository. Use relative URLs so static hosting under a repository path works. Keep common brand styles shared across pages, with page-specific styles where useful. Keep text, media, configuration, source, and generated output easy to distinguish.
 
-Hawker is a useful static reference: `index.html` for the landing page, `our-goal.html` for the mission, `styles.css` for shared styling, `our-goal.css` for that page's layout, `app.js` for homepage interactions, and `config.js` for the enquiry address. Its local server explicitly allows served files; add new public files to that list. Never expose `.git`, secrets, or workspace files through a preview server.
+Hawker uses `index.html` for the landing page, `our-goal.html` for the mission, `styles.css` for shared styling, `our-goal.css` for the mission layout, `app.js` for homepage interactions, and `config.js` for the enquiry address. Add public assets to `public-files.mjs`. The local server uses this list, and the production build copies the same files into `dist/`.
 
 Su is a useful content-driven reference: edit `images/`, `audio/`, and `text/`, then run `node build.mjs`. Preview and deploy the generated `dist/` output. Keep private masters and unapproved media off the public site.
 
@@ -83,7 +83,15 @@ The main organisational issue is the outer CREM-A-REE repository containing unre
 
 Future priorities are business-approved content for incomplete examples, readable secondary typography, confirmation of each project's actual deployment destination, and a fuller HVAC README plus review of its navigation targets and production enquiry connection. These are recorded considerations, not a claim that every site has passed a fresh full production audit today.
 
-### GitHub verification during this review
+### Hawker launch record — December 17, 2026
+
+- **Production repair.** The homepage returned HTTP 500. The Vercel runtime log showed `ReferenceError: document is not defined` because Node ran the browser script. Commit [a66f631](https://github.com/owusuT/Hawker-website-page/commit/a66f631) added a static build. Vercel project `hawker-website-page` builds from `main` with `framework: null`, `npm run build`, and output directory `dist`. Both pages and all five supporting assets returned HTTP 200 after deployment.
+- **Domain and HTTPS.** Hostinger manages DNS for `hawkerweb.in`. The root A record previously pointed to the parking address `2.57.91.91`. The final addresses were `216.198.79.1` and `64.29.17.1`, both at `@` with a 60-second TTL. Vercel reported valid DNS and issued an automatically renewing certificate. The [homepage](https://hawkerweb.in/) and [Our Goal](https://hawkerweb.in/our-goal.html) both loaded over HTTPS.
+- **Customer enquiries.** Commit [0072cfc](https://github.com/owusuT/Hawker-website-page/commit/0072cfc) switched the homepage contact link and enquiry draft to `support@hawkerweb.in`. The published link was verified on desktop and at 320 px. Mailbox delivery still needs a separate email test.
+
+For the manual procedure, see the [illustrated Hawker website guide](Hawker-website-guide.pdf).
+
+### GitHub verification during the December 15 review
 
 The root, Hawker, Su, and HVAC documentation commits were pushed and their local commits were compared with the actual remote `main` refs. All four matched. Existing unrelated files and deletions were preserved. GitHub CLI was switched to the saved `owusuT` account at the user's request.
 
