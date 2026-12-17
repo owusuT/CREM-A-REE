@@ -57,7 +57,7 @@ Hawker is a useful static reference: `index.html` for the landing page, `our-goa
 
 Su is a useful content-driven reference: edit `images/`, `audio/`, and `text/`, then run `node build.mjs`. Preview and deploy the generated `dist/` output. Keep private masters and unapproved media off the public site.
 
-Hawker's enquiry form currently opens an email draft addressed to `owusu82takyina@gmail.com`; the visitor must send it. A text download is the fallback. Drafts use the current browser tab's session storage. This is not an automatic submission backend, and the interface must not claim an enquiry was sent.
+Hawker's enquiry form currently opens an email draft addressed to `support@hawkerweb.in`; the visitor must send it. A text download is the fallback. Drafts use the current browser tab's session storage. This is not an automatic submission backend, and the interface must not claim an enquiry was sent.
 
 ## Required workflow: check, update GitHub, verify
 
